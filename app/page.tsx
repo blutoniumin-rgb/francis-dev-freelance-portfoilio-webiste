@@ -7,7 +7,40 @@ import { ProjectCard } from "@/components/project-card";
 import { projects } from "@/lib/projects";
 import { siteConfig } from "@/lib/site";
 
-const skills = ["React", "Next.js", "Python", "Django", "Django REST", "PostgreSQL", "MySQL", "React Native", "AWS", "LLMs", "OpenAI", "Agentic Workflows", "RAG", "AI Automation"];
+const skills = [
+  "React",
+  "Next.js",
+  "Python",
+  "JavaScript",
+  "TypeScript",
+  "SQL",
+  "HTML5",
+  "CSS3",
+  "REST APIs",
+  "JSON",
+  "XML",
+  "jQuery",
+  "React.js",
+  "React Native",
+  "Ant Design",
+  "Material UI",
+  "Tailwind CSS",
+  "Django",
+  "Django REST Framework",
+  "FastAPI",
+  "Flask",
+  "PostgreSQL",
+  "MySQL",
+  "SQLite",
+  "AWS (EC2, S3, Cognito, SES, KMS)",
+  "Docker",
+  "GitLab CI/CD",
+  "LLMs",
+  "OpenAI",
+  "Agentic Workflows",
+  "RAG",
+  "AI Automation",
+];
 const services = [
   { icon: Globe2, title: "Website development", text: "Fast, conversion-focused websites that make a strong first impression." },
   { icon: ShoppingBag, title: "E-commerce", text: "Storefronts and shopping journeys designed to turn interest into sales." },
@@ -23,8 +56,11 @@ const services = [
 export default function Home() { return <main>
   <header className="nav-shell"><nav className="nav shell"><Link href="/" className="wordmark">John Francis<span>.</span></Link><div className="nav-links"><a href="#about">About</a><a href="#work">Work</a><a href="#services">Services</a><a href={`mailto:${siteConfig.email}`}>Let&apos;s talk <ArrowUpRight size={15} /></a></div></nav></header>
   <section className="hero shell">
-    <div className="availability"><i /> Available for select projects <span>•</span> 5+ years experience</div>
-    <div className="hero-grid"><div><p className="kicker">Independent full-stack developer</p><h1>I build digital products that move <em>ideas</em> forward.</h1><p className="mobile-identity"><Image src={siteConfig.portraitUrl} alt="" width={42} height={42} className="mobile-avatar" />{siteConfig.name} <span>·</span> {siteConfig.role}</p></div><div className="portrait-wrap"><div className="portrait-placeholder">{siteConfig.portraitUrl ? <Image src={siteConfig.portraitUrl} alt={`${siteConfig.name} portrait`} fill sizes="(max-width: 760px) 0px, 300px" className="portrait-image" /> : <><span>YOUR<br />PORTRAIT</span><Sparkles size={22} /></>}</div><p><strong>{siteConfig.name}</strong> <span>·</span> {siteConfig.role}</p></div></div>
+    <div className="availability" aria-label="Over 5 years of experience">
+      <span className="availability-dot" aria-hidden="true" />
+      <span className="availability-primary">5+ years experience</span>
+    </div>
+    <div className="hero-grid"><div><p className="kicker">Independent full-stack developer</p><h1>Building the <em>digital</em> side of your next big idea.</h1><p className="mobile-identity"><Image src={siteConfig.portraitUrl} alt="" width={42} height={42} className="mobile-avatar" />{siteConfig.name} <span>·</span> {siteConfig.role}</p></div><div className="portrait-wrap"><div className="portrait-placeholder">{siteConfig.portraitUrl ? <Image src={siteConfig.portraitUrl} alt={`${siteConfig.name} portrait`} fill sizes="(max-width: 760px) 0px, 300px" className="portrait-image" /> : <><span>YOUR<br />PORTRAIT</span><Sparkles size={22} /></>}</div><p><strong>{siteConfig.name}</strong> <span>·</span> {siteConfig.role}</p></div></div>
     <div className="hero-bottom"><p>I design and develop polished websites, web apps, mobile experiences, and dependable systems for ambitious businesses and startups.</p><MagneticLink className="circle-link" href="#work"><ArrowDownRight size={28} /><span>Explore work</span></MagneticLink></div>
   </section>
   <section className="skills-section"><div className="shell"><p className="eyebrow">A practical, end-to-end toolkit</p></div><Marquee items={skills} /></section>
