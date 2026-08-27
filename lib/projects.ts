@@ -20,6 +20,17 @@ const image = (src: string, alt: string, orientation?: GalleryImage["orientation
 
 export const projects: Project[] = [
   {
+    slug: "finarch-construction-management", title: "Finarch Construction Management", category: "Construction operations platform", eyebrow: "Multi-site business software",
+    summary: "A unified internal platform for construction companies to manage sites, clients, teams, tasks, inventory, and accounting from one workspace.",
+    overview: "Built for Finarch Construction, this Next.js operations suite replaces scattered spreadsheets and disconnected tools with one role-aware system for running multiple construction sites and client engagements. The interface uses a clean, data-first admin theme: a crisp white workspace, soft blue navigation, blue primary actions, and colour-coded operational metrics that make key information easy to scan.",
+    useCase: "Designed for construction businesses coordinating multiple companies, projects, sites, clients, workforce members, suppliers, purchase orders, materials, assets, budgets, and accounts. Multi-user access gives each team member the tools and visibility appropriate to their role.",
+    workflow: "The dashboard surfaces live project, site, inventory, task, purchase-order, asset, budget, warehouse, audit, and approval signals. Dedicated project and task views help teams plan work and track progress, while accounting and inventory workflows keep costs, stock, suppliers, and site operations connected. English and Arabic dashboards support multilingual teams.",
+    role: "Full-stack product development — Next.js application, FastAPI services, Neon database, Redis caching, multi-user workflows, and responsive dashboard UI.", capabilities: ["Multi-site & multi-client management", "Role-based multi-user workspace", "Project, task & workforce tracking", "Inventory, suppliers & purchase orders", "Budgeting, accounting & audit workflows", "Arabic & English language support"], technologies: ["Next.js", "FastAPI", "Neon PostgreSQL", "Redis", "TypeScript"],
+    cover: image("/constrution-management-software-for-finearch constrution/Dashboard-english.png", "Finarch Construction Management dashboard"), gallery: [
+      image("/constrution-management-software-for-finearch constrution/Dashboard-english.png", "English operations dashboard"), image("/constrution-management-software-for-finearch constrution/projects page.png", "Multi-project management workspace"), image("/constrution-management-software-for-finearch constrution/task-management.png", "Construction task management"), image("/constrution-management-software-for-finearch constrution/arabic dashboard for mutiple lanuage suppeort.png", "Arabic dashboard with multilingual support")
+    ]
+  },
+  {
     slug: "dcreative-studio", title: "DCreative Studio", category: "Marketing website", eyebrow: "Brand experience",
     summary: "An editorial, visual-first website designed to make a creative studio’s work feel immediate and memorable.",
     overview: "A polished marketing presence that demonstrates how narrative, art direction, and responsive layout can turn a portfolio into a conversion-focused brand experience.",
